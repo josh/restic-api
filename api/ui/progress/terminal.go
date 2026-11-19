@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/restic/restic/api/restic"
-	"github.com/restic/restic/api/ui"
+	"github.com/josh/restic-api/api/restic"
+	"github.com/josh/restic-api/api/ui"
 )
 
 // CalculateProgressInterval returns the interval configured via RESTIC_PROGRESS_FPS

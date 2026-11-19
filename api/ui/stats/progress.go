@@ -5,8 +5,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/restic/restic/api/ui"
-	"github.com/restic/restic/api/ui/progress"
+	"github.com/josh/restic-api/api/ui"
+	"github.com/josh/restic-api/api/ui/progress"
 )
 
 // Progress reports progress for the stats command.

@@ -4,7 +4,7 @@ import (
 	"context"
 	"iter"
 
-	"github.com/restic/restic/api/errors"
+	"github.com/josh/restic-api/api/errors"
 )
 
 // ErrInvalidData is used to report that a file is corrupted

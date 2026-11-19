@@ -17,10 +17,10 @@ import (
 	"github.com/klauspost/compress/zstd"
 	"golang.org/x/sync/errgroup"
 
-	"github.com/restic/restic/api/repository/crypto"
-	"github.com/restic/restic/api/repository/index"
-	"github.com/restic/restic/api/repository/pack"
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/repository/crypto"
+	"github.com/josh/restic-api/api/repository/index"
+	"github.com/josh/restic-api/api/repository/pack"
+	"github.com/josh/restic-api/api/restic"
 )
 
 type packDumpEntry struct {

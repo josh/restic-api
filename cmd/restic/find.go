@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/restic/restic/api/data"
+	"github.com/josh/restic-api/api/data"
 	"github.com/spf13/pflag"
 )
 

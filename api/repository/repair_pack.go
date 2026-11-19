@@ -6,8 +6,8 @@ import (
 	"io"
 	"slices"
 
-	"github.com/restic/restic/api/repository/pack"
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/repository/pack"
+	"github.com/josh/restic-api/api/restic"
 )
 
 func RepairPacks(ctx context.Context, repo *Repository, ids restic.IDSet, printer restic.Printer) error {

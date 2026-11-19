@@ -3,8 +3,8 @@ package pack
 import (
 	"fmt"
 
-	"github.com/restic/restic/api/repository/crypto"
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/repository/crypto"
+	"github.com/josh/restic-api/api/restic"
 )
 
 // Blob is one part of a file or a tree with pack layout information.

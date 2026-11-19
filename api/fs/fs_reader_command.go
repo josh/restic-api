@@ -7,7 +7,7 @@ import (
 	"io"
 	"os/exec"
 
-	"github.com/restic/restic/api/errors"
+	"github.com/josh/restic-api/api/errors"
 )
 
 // commandReader wraps a command such that its standard output can be read using

@@ -3,7 +3,7 @@ package restic
 import (
 	"fmt"
 
-	"github.com/restic/restic/api/errors"
+	"github.com/josh/restic-api/api/errors"
 )
 
 // PackBlob is one index entry for a blob in a pack file.

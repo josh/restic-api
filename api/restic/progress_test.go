@@ -3,7 +3,7 @@ package restic_test
 import (
 	"testing"
 
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/restic"
 )
 
 func TestNoopCounter(_ *testing.T) {

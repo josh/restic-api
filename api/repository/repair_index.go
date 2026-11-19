@@ -3,9 +3,9 @@ package repository
 import (
 	"context"
 
-	"github.com/restic/restic/api/repository/index"
-	"github.com/restic/restic/api/repository/pack"
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/repository/index"
+	"github.com/josh/restic-api/api/repository/pack"
+	"github.com/josh/restic-api/api/restic"
 )
 
 type RepairIndexOptions struct {

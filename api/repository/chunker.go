@@ -2,7 +2,7 @@ package repository
 
 import (
 	"github.com/restic/chunker"
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/restic"
 )
 
 type baseChunker struct {

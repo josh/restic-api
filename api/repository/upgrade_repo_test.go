@@ -7,11 +7,11 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/restic/restic/api/backend"
-	"github.com/restic/restic/api/backend/local"
-	"github.com/restic/restic/api/errors"
-	"github.com/restic/restic/api/restic"
-	rtest "github.com/restic/restic/api/test"
+	"github.com/josh/restic-api/api/backend"
+	"github.com/josh/restic-api/api/backend/local"
+	"github.com/josh/restic-api/api/errors"
+	"github.com/josh/restic-api/api/restic"
+	rtest "github.com/josh/restic-api/api/test"
 )
 
 func TestUpgradeRepoV2(t *testing.T) {

@@ -5,7 +5,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/restic/restic/api/errors"
+	"github.com/josh/restic-api/api/errors"
 )
 
 // ErrBadString is returned when an empty path string is passed to prepareStr

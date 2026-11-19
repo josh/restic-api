@@ -1,6 +1,6 @@
 package pack
 
-import "github.com/restic/restic/api/restic"
+import "github.com/josh/restic-api/api/restic"
 
 // PackedBlob is one index entry for a blob in a pack (may be duplicate across indexes).
 type PackedBlob struct {

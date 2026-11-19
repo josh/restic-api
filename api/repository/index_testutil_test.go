@@ -1,8 +1,8 @@
 package repository
 
 import (
-	"github.com/restic/restic/api/repository/pack"
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/repository/pack"
+	"github.com/josh/restic-api/api/restic"
 )
 
 // BlobsInPack returns index entries for blobs stored in packID, sorted by offset.

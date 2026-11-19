@@ -3,17 +3,17 @@ package main
 import (
 	"bufio"
 	"context"
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/restic"
 	"os"
 	"path/filepath"
 	"regexp"
 	"strings"
 	"testing"
 
-	"github.com/restic/restic/api/backend"
-	"github.com/restic/restic/api/global"
-	"github.com/restic/restic/api/repository"
-	rtest "github.com/restic/restic/api/test"
+	"github.com/josh/restic-api/api/backend"
+	"github.com/josh/restic-api/api/global"
+	"github.com/josh/restic-api/api/repository"
+	rtest "github.com/josh/restic-api/api/test"
 )
 
 func testRunKeyListOtherIDs(t testing.TB, gopts global.Options) []string {

@@ -7,9 +7,9 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/restic/restic/api/debug"
-	"github.com/restic/restic/api/repository/pack"
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/debug"
+	"github.com/josh/restic-api/api/repository/pack"
+	"github.com/josh/restic-api/api/restic"
 	"golang.org/x/sync/errgroup"
 )
 

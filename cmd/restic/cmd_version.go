@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"runtime"
 
-	"github.com/restic/restic/api/global"
-	"github.com/restic/restic/api/ui/progress"
+	"github.com/josh/restic-api/api/global"
+	"github.com/josh/restic-api/api/ui/progress"
 	"github.com/spf13/cobra"
 )
 

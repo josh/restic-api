@@ -4,9 +4,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/restic/restic/api/restic"
-	"github.com/restic/restic/api/restorer"
-	"github.com/restic/restic/api/ui/progress"
+	"github.com/josh/restic-api/api/restic"
+	"github.com/josh/restic-api/api/restorer"
+	"github.com/josh/restic-api/api/ui/progress"
 )
 
 type State struct {

@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/restic/restic/api/data"
+	"github.com/josh/restic-api/api/data"
 )
 
 func lchown(name string, node *data.Node, lookupByName bool, warn func(msg string)) error {

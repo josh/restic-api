@@ -5,8 +5,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/restic/restic/api/fileio"
-	rtest "github.com/restic/restic/api/test"
+	"github.com/josh/restic-api/api/fileio"
+	rtest "github.com/josh/restic-api/api/test"
 )
 
 func TestTempFile(t *testing.T) {

@@ -10,8 +10,8 @@ import (
 	"time"
 
 	"github.com/pkg/errors"
-	"github.com/restic/restic/api/backend"
-	"github.com/restic/restic/api/debug"
+	"github.com/josh/restic-api/api/backend"
+	"github.com/josh/restic-api/api/debug"
 )
 
 // Cache manages a local cache.

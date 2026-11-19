@@ -4,9 +4,9 @@ import (
 	"context"
 	"iter"
 
-	"github.com/restic/restic/api/errors"
-	"github.com/restic/restic/api/repository/index"
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/errors"
+	"github.com/josh/restic-api/api/repository/index"
+	"github.com/josh/restic-api/api/restic"
 )
 
 // IndexBlob is one blob handle from an on-disk index file, or an error from loading/decoding

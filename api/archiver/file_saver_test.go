@@ -8,10 +8,10 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/restic/restic/api/data"
-	"github.com/restic/restic/api/fs"
-	"github.com/restic/restic/api/repository"
-	"github.com/restic/restic/api/test"
+	"github.com/josh/restic-api/api/data"
+	"github.com/josh/restic-api/api/fs"
+	"github.com/josh/restic-api/api/repository"
+	"github.com/josh/restic-api/api/test"
 	"golang.org/x/sync/errgroup"
 )
 

@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/restic/restic/api/repository"
-	rtest "github.com/restic/restic/api/test"
+	"github.com/josh/restic-api/api/repository"
+	rtest "github.com/josh/restic-api/api/test"
 )
 
 func TestRestorerRestoreEmptyHardlinkedFields(t *testing.T) {

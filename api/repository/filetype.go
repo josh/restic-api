@@ -1,8 +1,8 @@
 package repository
 
 import (
-	"github.com/restic/restic/api/backend"
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/backend"
+	"github.com/josh/restic-api/api/restic"
 )
 
 // Compile-time checks that restic and backend FileType constants match. A constant mismatch

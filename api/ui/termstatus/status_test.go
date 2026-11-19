@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	tty "github.com/restic/restic/api/terminal"
-	rtest "github.com/restic/restic/api/test"
+	tty "github.com/josh/restic-api/api/terminal"
+	rtest "github.com/josh/restic-api/api/test"
 )
 
 func TestSetStatus(t *testing.T) {

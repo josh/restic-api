@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/restic/restic/api/restic"
+	"github.com/josh/restic-api/api/restic"
 )
 
 // FindUsedBlobs traverses the tree ID and adds all seen blobs (trees and data

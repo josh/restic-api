@@ -3,7 +3,7 @@ package repository
 import (
 	"os"
 
-	"github.com/restic/restic/api/debug"
+	"github.com/josh/restic-api/api/debug"
 )
 
 // checkProcess will check if the process retaining the lock exists.
