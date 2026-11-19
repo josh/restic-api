@@ -8,13 +8,13 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/restic/restic/internal/data"
-	"github.com/restic/restic/internal/errors"
-	"github.com/restic/restic/internal/global"
-	"github.com/restic/restic/internal/repository"
-	"github.com/restic/restic/internal/restic"
-	"github.com/restic/restic/internal/ui"
-	"github.com/restic/restic/internal/ui/progress"
+	"github.com/restic/restic/api/data"
+	"github.com/restic/restic/api/errors"
+	"github.com/restic/restic/api/global"
+	"github.com/restic/restic/api/repository"
+	"github.com/restic/restic/api/restic"
+	"github.com/restic/restic/api/ui"
+	"github.com/restic/restic/api/ui/progress"
 )
 
 var catAllowedCmds = []string{"config", "index", "snapshot", "key", "masterkey", "lock", "pack", "blob", "tree"}
