@@ -14,29 +14,38 @@ permissions:
 
 jobs:
   sync:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-amd64
+
+    env:
+      MODULE_PATH: github.com/josh/restic-api
 
     steps:
       - name: Get latest tag
         id: tag
         env:
-          GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag }}
         shell: bash
         run: |
           set -euo pipefail
           if [ -z "$TAG" ]; then
-            TAG=$(gh api repos/restic/restic/releases/latest |
+            TAG=$(curl --fail --silent --show-error --location https://api.github.com/repos/restic/restic/releases/latest |
               jq -er '.tag_name | strings | select(length > 0)')
           fi
           git check-ref-format "refs/tags/$TAG"
           printf 'tag=%s\n' "$TAG" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Fetch upstream tag
+        env:
+          TAG: ${{ steps.tag.outputs.tag }}
+        run: |
+          git fetch --no-tags https://github.com/restic/restic.git "refs/tags/$TAG"
+          git checkout --force --detach FETCH_HEAD
+
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          repository: restic/restic
-          ref: ${{ steps.tag.outputs.tag }}
-          fetch-depth: 0
+          go-version: "1.26.10"
 
       - name: Configure git commit metadata
         run: |
@@ -48,7 +57,7 @@ jobs:
 
       - name: Install go-imports-rename
         run: |
-          go install github.com/sirkon/go-imports-rename@latest
+          go install github.com/sirkon/go-imports-rename@2717eeee6ed9473acb65e204106a18751e02d029
           echo "$HOME/go/bin" >>"$GITHUB_PATH"
 
       - name: Remove GitHub Actions workflows
@@ -66,8 +75,8 @@ jobs:
 
       - name: Patch fork name
         run: |
-          go-imports-rename --save 'github.com/restic/restic/ => github.com/${{ github.repository }}/'
-          sed -i "s|module github.com/restic/restic|module github.com/${{ github.repository }}|" go.mod
+          go-imports-rename --save "github.com/restic/restic/ => $MODULE_PATH/"
+          sed -i "s|module github.com/restic/restic|module $MODULE_PATH|" go.mod
           git add .
           git commit --message "Update module name to fork"
 
@@ -78,8 +87,6 @@ jobs:
       - name: Push tag
         env:
           TAG: ${{ steps.tag.outputs.tag }}
-          REPOSITORY: ${{ github.repository }}
         run: |
           git tag --force -- "$TAG"
-          git push --force "https://github.com/$REPOSITORY.git" \
-            "refs/tags/$TAG:refs/tags/$TAG"
+          git push --force origin "refs/tags/$TAG:refs/tags/$TAG"
