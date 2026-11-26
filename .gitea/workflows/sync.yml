@@ -1,6 +1,9 @@
 name: Sync Fork
 
 on:
+  push:
+    branches:
+      - "**"
   schedule:
     - cron: "0 0 1 * *"
   workflow_dispatch:
@@ -85,6 +88,7 @@ jobs:
           make
 
       - name: Push tag
+        if: github.event_name != 'push'
         env:
           TAG: ${{ steps.tag.outputs.tag }}
         run: |
